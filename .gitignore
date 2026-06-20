@@ -1,0 +1,26 @@
+# Fichiers de données (Trop lourds pour GitHub)
+*.csv
+data/
+
+# Fichiers d'environnement virtuel Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Fichiers Jupyter Notebooks cachés
+.ipynb_checkpoints/
+
+# Fichiers de configuration IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Fichiers personnels de contexte et d'IA (Ne pas push !)
+GEMINI.md
+CLAUDE.md
+copilot-instructions.md
+.cursorrules
+PROGRESS.md
+PLANNING.md
